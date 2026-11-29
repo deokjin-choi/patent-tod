@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "functional_fulfillment_facts",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "W1_emerged_weed",
+    "W1_seed_only",
+    "W1_scrape_soil",
+    "W1_cut_root",
+    "W1_shoot_only",
+    "W1_weed_cut",
+    "W1_other_principle",
+    "W1_removed",
+    "W2_weed",
+    "W2_soil_moves_to_ridge",
+    "W2_soil_displaced",
+    "W2_other_burial_principle",
+    "W2_weed_in_soil",
+    "W3_between_crop",
+    "W3_spares_crop",
+    "W3_physical_selective",
+    "W3_other_selective"
+  ],
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["answer", "function_id", "loc", "quote"],
+      "properties": {
+        "answer": {"type": "string", "enum": ["yes", "no"]},
+        "function_id": {"type": "integer", "minimum": 0},
+        "loc": {"type": "string"},
+        "quote": {"type": "string"}
+      }
+    }
+  },
+  "properties": {
+    "W1_emerged_weed": {"$ref": "#/$defs/fact"},
+    "W1_seed_only": {"$ref": "#/$defs/fact"},
+    "W1_scrape_soil": {"$ref": "#/$defs/fact"},
+    "W1_cut_root": {"$ref": "#/$defs/fact"},
+    "W1_shoot_only": {"$ref": "#/$defs/fact"},
+    "W1_weed_cut": {"$ref": "#/$defs/fact"},
+    "W1_other_principle": {"$ref": "#/$defs/fact"},
+    "W1_removed": {"$ref": "#/$defs/fact"},
+    "W2_weed": {"$ref": "#/$defs/fact"},
+    "W2_soil_moves_to_ridge": {"$ref": "#/$defs/fact"},
+    "W2_soil_displaced": {"$ref": "#/$defs/fact"},
+    "W2_other_burial_principle": {"$ref": "#/$defs/fact"},
+    "W2_weed_in_soil": {"$ref": "#/$defs/fact"},
+    "W3_between_crop": {"$ref": "#/$defs/fact"},
+    "W3_spares_crop": {"$ref": "#/$defs/fact"},
+    "W3_physical_selective": {"$ref": "#/$defs/fact"},
+    "W3_other_selective": {"$ref": "#/$defs/fact"}
+  }
+}

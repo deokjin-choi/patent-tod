@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "functional_fulfillment_v2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["W1", "W2", "W3"],
+  "$defs": {
+    "match": {
+      "type": "string",
+      "enum": ["yes", "partial", "no", "unclear"]
+    },
+    "evidence_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["dimension", "loc", "quote"],
+      "properties": {
+        "dimension": {
+          "type": "string",
+          "enum": ["object", "action", "outcome"]
+        },
+        "loc": {
+          "type": "string",
+          "pattern": "^\\[(P[0-9]{4,5}|C[0-9]{1,3})\\]$"
+        },
+        "quote": {
+          "type": "string"
+        }
+      }
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "object_match",
+        "action_match",
+        "outcome_match",
+        "card_functions",
+        "evidence",
+        "reason"
+      ],
+      "properties": {
+        "object_match": {
+          "$ref": "#/$defs/match"
+        },
+        "action_match": {
+          "$ref": "#/$defs/match"
+        },
+        "outcome_match": {
+          "$ref": "#/$defs/match"
+        },
+        "card_functions": {
+          "type": "array",
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer"
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "$ref": "#/$defs/evidence_item"
+          }
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    }
+  },
+  "properties": {
+    "W1": {
+      "$ref": "#/$defs/task"
+    },
+    "W2": {
+      "$ref": "#/$defs/task"
+    },
+    "W3": {
+      "$ref": "#/$defs/task"
+    }
+  }
+}
