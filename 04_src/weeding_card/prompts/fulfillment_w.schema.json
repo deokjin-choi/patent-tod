@@ -7,7 +7,7 @@
   "$defs": {
     "match": {
       "type": "string",
-      "enum": ["yes", "partial", "no", "unclear"]
+      "enum": ["yes", "incomplete", "no", "unclear"]
     },
     "evidence_item": {
       "type": "object",

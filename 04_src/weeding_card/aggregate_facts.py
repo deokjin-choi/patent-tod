@@ -182,7 +182,7 @@ def _w1(card: dict, facts: dict) -> dict:
     if scrape and cut_root:
         act = "yes"
     elif shoot or weed_cut or scrape or cut_root:
-        act = "partial"
+        act = "incomplete"
     elif other:
         act = "no"
     else:
@@ -195,30 +195,27 @@ def _w2(card: dict, facts: dict) -> dict:
     weed = accepted(card, facts, "W2_weed")
     soil_move = accepted(card, facts, "W2_soil_moves_to_ridge")
     displaced = accepted(card, facts, "W2_soil_displaced")
-    other = accepted(card, facts, "W2_other_burial_principle")
     buried = accepted(card, facts, "W2_weed_in_soil")
     ids = _ids(card, facts, ["W2_weed", "W2_soil_moves_to_ridge", "W2_soil_displaced", "W2_other_burial_principle", "W2_weed_in_soil"])
     claim_ok = claim_supported_for(card, facts, DECISIVE["W2"])
     obj = "yes" if weed or buried else "unclear"
     if soil_move:
         act = "yes"
-    elif other:
-        act = "no"
     elif displaced:
-        act = "partial"
+        act = "incomplete"
+    elif buried:
+        # 농민의 흙 이동이 없고 잡초가 흙 속에 있으면 행위는 다른 것이다.
+        # 다른 매몰 원리를 모델이 골랐는지는 이 칸을 바꾸지 않는다.
+        act = "no"
     else:
         act = "unclear"
     out = "yes" if buried else "unclear"
-    # 직접은 흙 이동과 매몰이, 대체는 다른 원리와 매몰이 같은 기능일 때만 결과를 묶는다.
+    # 직접 수행만 흙 이동과 매몰이 같은 기능일 것을 요구한다.
     # 효과 근거는 기능 id 가 없으므로 행위 기능과 다른 기작으로 보지 않는다.
-    pair = []
-    if act == "yes" and out == "yes":
-        pair = ["W2_soil_moves_to_ridge", "W2_weed_in_soil"]
-    elif act == "no" and out == "yes":
-        pair = ["W2_other_burial_principle", "W2_weed_in_soil"]
-    same = _same_mechanism(card, facts, pair) if pair else True
-    if pair and not same:
+    same = True
+    if act == "yes" and out == "yes" and not _same_mechanism(card, facts, ["W2_soil_moves_to_ridge", "W2_weed_in_soil"]):
         out = "unclear"
+        same = False
     return _task(obj, act, out, ids, claim_ok, mechanism_same=same)
 
 

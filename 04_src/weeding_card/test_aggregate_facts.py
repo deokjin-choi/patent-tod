@@ -71,16 +71,17 @@ class AggregateFactsTest(unittest.TestCase):
         got = aggregate(card, facts)["W2"]
         self.assertEqual((got["object_match"], got["action_match"], got["outcome_match"], got["relation"]), ("yes", "yes", "yes", "direct"))
 
-    def test_burial_outcome_without_principle_is_uncertain(self):
+    def test_burial_outcome_without_named_principle_is_substitute(self):
         quote = "the weeds are buried in the soil after the pass"
         card = card_with(fn(1, quote))
         facts = blank()
         facts["W2_weed"] = fact("yes", 1, "[C1]", quote)
         facts["W2_weed_in_soil"] = fact("yes", 1, "[C1]", quote)
         got = aggregate(card, facts)["W2"]
-        self.assertEqual(got["action_match"], "unclear")
+        self.assertEqual(got["object_match"], "yes")
+        self.assertEqual(got["action_match"], "no")
         self.assertEqual(got["outcome_match"], "yes")
-        self.assertEqual(got["relation"], "uncertain")
+        self.assertEqual(got["relation"], "substitute")
 
     def test_soil_move_without_burial_outcome_is_uncertain(self):
         quote = "soil from the furrow is moved onto the crop row"
@@ -138,7 +139,7 @@ class AggregateFactsTest(unittest.TestCase):
         facts["W3_between_crop"] = fact("yes", 2, "[C1]", place)
         facts["W3_physical_selective"] = fact("yes", 2, "[C1]", place)
         got = aggregate(card, facts)
-        self.assertEqual(got["W1"]["action_match"], "partial")
+        self.assertEqual(got["W1"]["action_match"], "incomplete")
         self.assertNotEqual(got["W1"]["action_match"], "yes")
         self.assertEqual(got["W3"]["object_match"], "yes")
         self.assertEqual(got["W3"]["outcome_match"], "unclear")
@@ -174,7 +175,7 @@ class AggregateFactsTest(unittest.TestCase):
         facts["W2_weed"] = fact("yes", 1, "[C1]", quote)
         facts["W2_soil_displaced"] = fact("yes", 1, "[C1]", quote)
         got = aggregate(card, facts)["W2"]
-        self.assertEqual(got["action_match"], "partial")
+        self.assertEqual(got["action_match"], "incomplete")
         self.assertEqual(got["outcome_match"], "unclear")
         self.assertEqual(got["relation"], "partial")
 

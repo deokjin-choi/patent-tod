@@ -93,4 +93,6 @@ W1의 대상은 이미 난 잡초와 그 뿌리·줄기다. 두둑이라는 단�
 
 이 문장의 수는 아직 없다. 전체를 Gemma로 판정한 뒤의 가설이다. 소농 조건으로 거르는 일은 그 다음이다.
 
-프롬프트는 `04_src/weeding_card/prompts/fulfillment_w.md`이고, 출력 스키마는 같은 폴더의 `fulfillment_w.schema.json`이다. 모델은 대상·행위·결과 일치와 근거만 낸다. 관계 이름은 모델 출력이 아니다. `04_src/weeding_card/derive_relation.py`의 `derive_relation`이 그 세 칸과, 인용된 기능에 `claim`이 `none`이 아닌 것이 있는지로 계산한다. 사용자 메시지는 카드 파일의 `output` 객체만 JSON으로 넣는다. 특허 원문과 카드의 실행 메타데이터는 넣지 않는다.
+프롬프트는 `04_src/weeding_card/prompts/fulfillment_w.md`이고, 출력 스키마는 같은 폴더의 `fulfillment_w.schema.json`이다. 모델은 대상·행위·결과 일치와 근거만 낸다. 관계 이름은 모델 출력이 아니다. `04_src/weeding_card/derive_relation.py`의 `derive_relation`이 그 세 칸과, 인용된 기능에 `claim`이 `none`이 아닌 것이 있는지로 계산한다. 칸 값이 같으면 작업이 W1이든 W2든 W3든 관계는 같다. 그 전체 조합은 [relation-map.tsv](relation-map.tsv)다. 사용자 메시지는 카드 파일의 `output` 객체만 JSON으로 넣는다. 특허 원문과 카드의 실행 메타데이터는 넣지 않는다.
+
+세 판정 방법의 흐름은 [mapping-methods.png](mapping-methods.png)에 있다.

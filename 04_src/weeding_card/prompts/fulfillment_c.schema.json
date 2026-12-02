@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "method_c_oarc",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["W1", "W2", "W3"],
+  "$defs": {
+    "cell": {"type": "string", "enum": ["yes", "no", "incomplete", "unclear"]},
+    "evidence_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["loc", "quote"],
+      "properties": {
+        "loc": {"type": "string"},
+        "quote": {"type": "string"}
+      }
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["object_match", "action_match", "outcome_match", "claim_match", "reason", "evidence"],
+      "properties": {
+        "object_match": {"$ref": "#/$defs/cell"},
+        "action_match": {"$ref": "#/$defs/cell"},
+        "outcome_match": {"$ref": "#/$defs/cell"},
+        "claim_match": {"type": "string", "enum": ["yes", "no"]},
+        "reason": {"type": "string"},
+        "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence_item"}}
+      }
+    }
+  },
+  "properties": {
+    "W1": {"$ref": "#/$defs/task"},
+    "W2": {"$ref": "#/$defs/task"},
+    "W3": {"$ref": "#/$defs/task"}
+  }
+}

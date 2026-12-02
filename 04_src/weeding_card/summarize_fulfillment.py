@@ -87,7 +87,7 @@ def main() -> None:
                     uncertain_why[w]["object_unclear"] += 1
                 elif task["action_match"] == "unclear":
                     uncertain_why[w]["action_unclear"] += 1
-                elif task["outcome_match"] in ("unclear", "partial"):
+                elif task["outcome_match"] in ("unclear", "incomplete"):
                     uncertain_why[w]["outcome_open"] += 1
                 else:
                     uncertain_why[w]["other"] += 1

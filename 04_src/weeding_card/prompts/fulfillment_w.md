@@ -74,7 +74,7 @@ Does the technical function act on the object required
 by the field operation, in the relevant context?
 
 - yes: the required object and context are supported.
-- partial: only part of the required object is addressed.
+- incomplete: only part of the required object is addressed.
 - no: the function acts on a different object.
 - unclear: the object or its context cannot be established
   from the card.
@@ -93,7 +93,7 @@ Does the technical function perform the existing
 field action?
 
 - yes: performs the essential physical action.
-- partial: performs only a constituent part of that action.
+- incomplete: performs only a constituent part of that action.
 - no: performs a different action or principle.
 - unclear: the action cannot be established.
 
@@ -110,7 +110,7 @@ outcome of the field operation?
 
 - yes: the required outcome is explicitly stated or
   directly entailed by the described technical function.
-- partial: only part of the required outcome is achieved.
+- incomplete: only part of the required outcome is achieved.
 - no: the described outcome is incompatible with or
   unrelated to the required outcome.
 - unclear: the required outcome is not established.
@@ -126,7 +126,7 @@ or general weed control establishes a specific outcome.
 
 # 4. Evidence requirements
 
-Ground each positive or partial assessment in the
+Ground each positive or incomplete assessment in the
 technical information provided by the card.
 
 Use the function's verb, object, means, and evidence
@@ -176,7 +176,7 @@ with no established suppression effect.
 
 W1:
 object_match = yes
-action_match = partial
+action_match = incomplete
 outcome_match = unclear
 
 Example D:
@@ -211,7 +211,7 @@ operation between crops or protection of neighboring crops.
 
 W3:
 object_match = unclear
-action_match = partial
+action_match = incomplete
 outcome_match = unclear
 
 # 6. Output

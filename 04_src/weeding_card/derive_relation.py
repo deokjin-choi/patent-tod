@@ -45,14 +45,14 @@ def derive_relation(task, claim_supported):
             return "direct"
         if act == "no":
             return "substitute"
-        if act == "partial":
+        if act == "incomplete":
             return "partial"
 
-    # Established partial fulfillment
+    # Object matches, and the action or the outcome covers only part of the task.
     if obj == "yes":
-        if act == "partial":
+        if act == "incomplete":
             return "partial"
-        if act == "yes" and out == "partial":
+        if act == "yes" and out == "incomplete":
             return "partial"
 
     # Other cases require further evidence
