@@ -1,0 +1,1117 @@
+{
+ "n": 3328,
+ "duplicate_ids": [],
+ "invalid_relations": 0,
+ "patent_csv_rows": 9984,
+ "missing_fulltext": 0,
+ "scales": {
+  "detail_count": 2856,
+  "detail_overall": 85.8173076923077,
+  "detail_row": 100.0,
+  "merged_count": 2856,
+  "merged_overall": 85.8173076923077,
+  "merged_row": 100.0
+ },
+ "checks": [
+  {
+   "key": "W1_A_to_B",
+   "src_detail": {
+    "Direct": 631,
+    "Substitute": 283,
+    "Partial": 267,
+    "Uncertain": 972,
+    "None": 1175
+   },
+   "dst_detail": {
+    "Direct": 10,
+    "Substitute": 49,
+    "Partial": 533,
+    "Uncertain": 2714,
+    "None": 22
+   },
+   "src_merged": {
+    "Related": 1181,
+    "Uncertain": 972,
+    "None": 1175
+   },
+   "dst_merged": {
+    "Related": 592,
+    "Uncertain": 2714,
+    "None": 22
+   }
+  },
+  {
+   "key": "W1_A_to_C",
+   "src_detail": {
+    "Direct": 631,
+    "Substitute": 283,
+    "Partial": 267,
+    "Uncertain": 972,
+    "None": 1175
+   },
+   "dst_detail": {
+    "Direct": 62,
+    "Substitute": 222,
+    "Partial": 1249,
+    "Uncertain": 965,
+    "None": 830
+   },
+   "src_merged": {
+    "Related": 1181,
+    "Uncertain": 972,
+    "None": 1175
+   },
+   "dst_merged": {
+    "Related": 1533,
+    "Uncertain": 965,
+    "None": 830
+   }
+  },
+  {
+   "key": "W1_B_to_C",
+   "src_detail": {
+    "Direct": 10,
+    "Substitute": 49,
+    "Partial": 533,
+    "Uncertain": 2714,
+    "None": 22
+   },
+   "dst_detail": {
+    "Direct": 62,
+    "Substitute": 222,
+    "Partial": 1249,
+    "Uncertain": 965,
+    "None": 830
+   },
+   "src_merged": {
+    "Related": 592,
+    "Uncertain": 2714,
+    "None": 22
+   },
+   "dst_merged": {
+    "Related": 1533,
+    "Uncertain": 965,
+    "None": 830
+   }
+  },
+  {
+   "key": "W2_A_to_B",
+   "src_detail": {
+    "Direct": 18,
+    "Substitute": 0,
+    "Partial": 5,
+    "Uncertain": 267,
+    "None": 3038
+   },
+   "dst_detail": {
+    "Direct": 0,
+    "Substitute": 14,
+    "Partial": 227,
+    "Uncertain": 3087,
+    "None": 0
+   },
+   "src_merged": {
+    "Related": 23,
+    "Uncertain": 267,
+    "None": 3038
+   },
+   "dst_merged": {
+    "Related": 241,
+    "Uncertain": 3087,
+    "None": 0
+   }
+  },
+  {
+   "key": "W2_A_to_C",
+   "src_detail": {
+    "Direct": 18,
+    "Substitute": 0,
+    "Partial": 5,
+    "Uncertain": 267,
+    "None": 3038
+   },
+   "dst_detail": {
+    "Direct": 2,
+    "Substitute": 14,
+    "Partial": 57,
+    "Uncertain": 489,
+    "None": 2766
+   },
+   "src_merged": {
+    "Related": 23,
+    "Uncertain": 267,
+    "None": 3038
+   },
+   "dst_merged": {
+    "Related": 73,
+    "Uncertain": 489,
+    "None": 2766
+   }
+  },
+  {
+   "key": "W2_B_to_C",
+   "src_detail": {
+    "Direct": 0,
+    "Substitute": 14,
+    "Partial": 227,
+    "Uncertain": 3087,
+    "None": 0
+   },
+   "dst_detail": {
+    "Direct": 2,
+    "Substitute": 14,
+    "Partial": 57,
+    "Uncertain": 489,
+    "None": 2766
+   },
+   "src_merged": {
+    "Related": 241,
+    "Uncertain": 3087,
+    "None": 0
+   },
+   "dst_merged": {
+    "Related": 73,
+    "Uncertain": 489,
+    "None": 2766
+   }
+  },
+  {
+   "key": "W3_A_to_B",
+   "src_detail": {
+    "Direct": 121,
+    "Substitute": 92,
+    "Partial": 76,
+    "Uncertain": 2077,
+    "None": 962
+   },
+   "dst_detail": {
+    "Direct": 23,
+    "Substitute": 7,
+    "Partial": 0,
+    "Uncertain": 3298,
+    "None": 0
+   },
+   "src_merged": {
+    "Related": 289,
+    "Uncertain": 2077,
+    "None": 962
+   },
+   "dst_merged": {
+    "Related": 30,
+    "Uncertain": 3298,
+    "None": 0
+   }
+  },
+  {
+   "key": "W3_A_to_C",
+   "src_detail": {
+    "Direct": 121,
+    "Substitute": 92,
+    "Partial": 76,
+    "Uncertain": 2077,
+    "None": 962
+   },
+   "dst_detail": {
+    "Direct": 51,
+    "Substitute": 14,
+    "Partial": 5,
+    "Uncertain": 1319,
+    "None": 1939
+   },
+   "src_merged": {
+    "Related": 289,
+    "Uncertain": 2077,
+    "None": 962
+   },
+   "dst_merged": {
+    "Related": 70,
+    "Uncertain": 1319,
+    "None": 1939
+   }
+  },
+  {
+   "key": "W3_B_to_C",
+   "src_detail": {
+    "Direct": 23,
+    "Substitute": 7,
+    "Partial": 0,
+    "Uncertain": 3298,
+    "None": 0
+   },
+   "dst_detail": {
+    "Direct": 51,
+    "Substitute": 14,
+    "Partial": 5,
+    "Uncertain": 1319,
+    "None": 1939
+   },
+   "src_merged": {
+    "Related": 30,
+    "Uncertain": 3298,
+    "None": 0
+   },
+   "dst_merged": {
+    "Related": 70,
+    "Uncertain": 1319,
+    "None": 1939
+   }
+  }
+ ],
+ "results": {
+  "W1_A_to_B": {
+   "detail": [
+    [
+     10,
+     5,
+     207,
+     409,
+     0
+    ],
+    [
+     0,
+     30,
+     44,
+     209,
+     0
+    ],
+    [
+     0,
+     1,
+     168,
+     98,
+     0
+    ],
+    [
+     0,
+     8,
+     68,
+     896,
+     0
+    ],
+    [
+     0,
+     5,
+     46,
+     1102,
+     22
+    ]
+   ],
+   "merged": [
+    [
+     465,
+     716,
+     0
+    ],
+    [
+     76,
+     896,
+     0
+    ],
+    [
+     51,
+     1102,
+     22
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 33.83413461538461,
+    "merged_agree": 41.55649038461539,
+    "unc_resolved": 7.818930041152264,
+    "unc_created": 77.16468590831919,
+    "unc_to_related": 7.818930041152264,
+    "unc_to_none": 0.0,
+    "none_to_related": 4.340425531914893,
+    "related_to_none": 0.0,
+    "src_decidable": 70.79326923076923,
+    "dst_decidable": 18.449519230769226,
+    "decidable_change": -52.34375,
+    "related_change": -17.698317307692307,
+    "none_change": -34.64543269230769,
+    "counts": {
+     "unc_to_related": 76,
+     "unc_to_none": 0,
+     "none_to_related": 51,
+     "related_to_none": 0,
+     "unc_src": 972,
+     "none_src": 1175,
+     "rel_src": 1181,
+     "decided_src": 2356
+    },
+    "src_counts": {
+     "Direct": 631,
+     "Substitute": 283,
+     "Partial": 267,
+     "Uncertain": 972,
+     "None": 1175
+    },
+    "dst_counts": {
+     "Direct": 10,
+     "Substitute": 49,
+     "Partial": 533,
+     "Uncertain": 2714,
+     "None": 22
+    }
+   }
+  },
+  "W1_A_to_C": {
+   "detail": [
+    [
+     61,
+     3,
+     541,
+     23,
+     3
+    ],
+    [
+     1,
+     120,
+     129,
+     30,
+     3
+    ],
+    [
+     0,
+     2,
+     251,
+     11,
+     3
+    ],
+    [
+     0,
+     20,
+     266,
+     647,
+     39
+    ],
+    [
+     0,
+     77,
+     62,
+     254,
+     782
+    ]
+   ],
+   "merged": [
+    [
+     1108,
+     64,
+     9
+    ],
+    [
+     286,
+     647,
+     39
+    ],
+    [
+     139,
+     254,
+     782
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 55.91947115384615,
+    "merged_agree": 76.23197115384616,
+    "unc_resolved": 33.43621399176955,
+    "unc_created": 13.497453310696095,
+    "unc_to_related": 29.4238683127572,
+    "unc_to_none": 4.012345679012346,
+    "none_to_related": 11.829787234042554,
+    "related_to_none": 0.7620660457239627,
+    "src_decidable": 70.79326923076923,
+    "dst_decidable": 71.00360576923077,
+    "decidable_change": 0.2103365384615472,
+    "related_change": 10.576923076923073,
+    "none_change": -10.36658653846154,
+    "counts": {
+     "unc_to_related": 286,
+     "unc_to_none": 39,
+     "none_to_related": 139,
+     "related_to_none": 9,
+     "unc_src": 972,
+     "none_src": 1175,
+     "rel_src": 1181,
+     "decided_src": 2356
+    },
+    "src_counts": {
+     "Direct": 631,
+     "Substitute": 283,
+     "Partial": 267,
+     "Uncertain": 972,
+     "None": 1175
+    },
+    "dst_counts": {
+     "Direct": 62,
+     "Substitute": 222,
+     "Partial": 1249,
+     "Uncertain": 965,
+     "None": 830
+    }
+   }
+  },
+  "W1_B_to_C": {
+   "detail": [
+    [
+     10,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     37,
+     7,
+     4,
+     0
+    ],
+    [
+     18,
+     9,
+     498,
+     6,
+     2
+    ],
+    [
+     33,
+     176,
+     744,
+     955,
+     806
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     22
+    ]
+   ],
+   "merged": [
+    [
+     580,
+     10,
+     2
+    ],
+    [
+     953,
+     955,
+     806
+    ],
+    [
+     0,
+     0,
+     22
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 45.73317307692308,
+    "merged_agree": 46.78485576923077,
+    "unc_resolved": 64.81208548268239,
+    "unc_created": 1.6286644951140066,
+    "unc_to_related": 35.11422254974208,
+    "unc_to_none": 29.69786293294031,
+    "none_to_related": 0.0,
+    "related_to_none": 0.33783783783783783,
+    "src_decidable": 18.449519230769226,
+    "dst_decidable": 71.00360576923077,
+    "decidable_change": 52.55408653846155,
+    "related_change": 28.27524038461538,
+    "none_change": 24.278846153846153,
+    "counts": {
+     "unc_to_related": 953,
+     "unc_to_none": 806,
+     "none_to_related": 0,
+     "related_to_none": 2,
+     "unc_src": 2714,
+     "none_src": 22,
+     "rel_src": 592,
+     "decided_src": 614
+    },
+    "src_counts": {
+     "Direct": 10,
+     "Substitute": 49,
+     "Partial": 533,
+     "Uncertain": 2714,
+     "None": 22
+    },
+    "dst_counts": {
+     "Direct": 62,
+     "Substitute": 222,
+     "Partial": 1249,
+     "Uncertain": 965,
+     "None": 830
+    }
+   }
+  },
+  "W2_A_to_B": {
+   "detail": [
+    [
+     0,
+     5,
+     8,
+     5,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     1,
+     1,
+     3,
+     0
+    ],
+    [
+     0,
+     5,
+     39,
+     223,
+     0
+    ],
+    [
+     0,
+     3,
+     179,
+     2856,
+     0
+    ]
+   ],
+   "merged": [
+    [
+     15,
+     8,
+     0
+    ],
+    [
+     44,
+     223,
+     0
+    ],
+    [
+     182,
+     2856,
+     0
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 6.730769230769231,
+    "merged_agree": 7.1514423076923075,
+    "unc_resolved": 16.47940074906367,
+    "unc_created": 93.56419470761189,
+    "unc_to_related": 16.47940074906367,
+    "unc_to_none": 0.0,
+    "none_to_related": 5.990783410138249,
+    "related_to_none": 0.0,
+    "src_decidable": 91.97716346153847,
+    "dst_decidable": 7.241586538461533,
+    "decidable_change": -84.73557692307693,
+    "related_change": 6.550480769230769,
+    "none_change": -91.2860576923077,
+    "counts": {
+     "unc_to_related": 44,
+     "unc_to_none": 0,
+     "none_to_related": 182,
+     "related_to_none": 0,
+     "unc_src": 267,
+     "none_src": 3038,
+     "rel_src": 23,
+     "decided_src": 3061
+    },
+    "src_counts": {
+     "Direct": 18,
+     "Substitute": 0,
+     "Partial": 5,
+     "Uncertain": 267,
+     "None": 3038
+    },
+    "dst_counts": {
+     "Direct": 0,
+     "Substitute": 14,
+     "Partial": 227,
+     "Uncertain": 3087,
+     "None": 0
+    }
+   }
+  },
+  "W2_A_to_C": {
+   "detail": [
+    [
+     1,
+     8,
+     6,
+     3,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     2,
+     2,
+     1
+    ],
+    [
+     1,
+     4,
+     28,
+     127,
+     107
+    ],
+    [
+     0,
+     2,
+     21,
+     357,
+     2658
+    ]
+   ],
+   "merged": [
+    [
+     17,
+     5,
+     1
+    ],
+    [
+     33,
+     127,
+     107
+    ],
+    [
+     23,
+     357,
+     2658
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 83.77403846153847,
+    "merged_agree": 84.19471153846153,
+    "unc_resolved": 52.43445692883895,
+    "unc_created": 11.826200588043124,
+    "unc_to_related": 12.359550561797754,
+    "unc_to_none": 40.0749063670412,
+    "none_to_related": 0.7570770243581304,
+    "related_to_none": 4.3478260869565215,
+    "src_decidable": 91.97716346153847,
+    "dst_decidable": 85.30649038461539,
+    "decidable_change": -6.67067307692308,
+    "related_change": 1.5024038461538463,
+    "none_change": -8.17307692307692,
+    "counts": {
+     "unc_to_related": 33,
+     "unc_to_none": 107,
+     "none_to_related": 23,
+     "related_to_none": 1,
+     "unc_src": 267,
+     "none_src": 3038,
+     "rel_src": 23,
+     "decided_src": 3061
+    },
+    "src_counts": {
+     "Direct": 18,
+     "Substitute": 0,
+     "Partial": 5,
+     "Uncertain": 267,
+     "None": 3038
+    },
+    "dst_counts": {
+     "Direct": 2,
+     "Substitute": 14,
+     "Partial": 57,
+     "Uncertain": 489,
+     "None": 2766
+    }
+   }
+  },
+  "W2_B_to_C": {
+   "detail": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     8,
+     3,
+     1,
+     2
+    ],
+    [
+     0,
+     5,
+     47,
+     26,
+     149
+    ],
+    [
+     2,
+     1,
+     7,
+     462,
+     2615
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "merged": [
+    [
+     63,
+     27,
+     151
+    ],
+    [
+     10,
+     462,
+     2615
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 15.53485576923077,
+    "merged_agree": 15.775240384615385,
+    "unc_resolved": 85.03401360544218,
+    "unc_created": 11.203319502074688,
+    "unc_to_related": 0.32393909944930355,
+    "unc_to_none": 84.71007450599288,
+    "none_to_related": null,
+    "related_to_none": 62.655601659751035,
+    "src_decidable": 7.241586538461533,
+    "dst_decidable": 85.30649038461539,
+    "decidable_change": 78.06490384615385,
+    "related_change": -5.048076923076923,
+    "none_change": 83.11298076923077,
+    "counts": {
+     "unc_to_related": 10,
+     "unc_to_none": 2615,
+     "none_to_related": 0,
+     "related_to_none": 151,
+     "unc_src": 3087,
+     "none_src": 0,
+     "rel_src": 241,
+     "decided_src": 241
+    },
+    "src_counts": {
+     "Direct": 0,
+     "Substitute": 14,
+     "Partial": 227,
+     "Uncertain": 3087,
+     "None": 0
+    },
+    "dst_counts": {
+     "Direct": 2,
+     "Substitute": 14,
+     "Partial": 57,
+     "Uncertain": 489,
+     "None": 2766
+    }
+   }
+  },
+  "W3_A_to_B": {
+   "detail": [
+    [
+     21,
+     0,
+     0,
+     100,
+     0
+    ],
+    [
+     0,
+     7,
+     0,
+     85,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     76,
+     0
+    ],
+    [
+     2,
+     0,
+     0,
+     2075,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     962,
+     0
+    ]
+   ],
+   "merged": [
+    [
+     28,
+     261,
+     0
+    ],
+    [
+     2,
+     2075,
+     0
+    ],
+    [
+     0,
+     962,
+     0
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 63.19110576923077,
+    "merged_agree": 63.19110576923077,
+    "unc_resolved": 0.09629272989889263,
+    "unc_created": 97.76179056754596,
+    "unc_to_related": 0.09629272989889263,
+    "unc_to_none": 0.0,
+    "none_to_related": 0.0,
+    "related_to_none": 0.0,
+    "src_decidable": 37.59014423076923,
+    "dst_decidable": 0.9014423076923066,
+    "decidable_change": -36.68870192307693,
+    "related_change": -7.7824519230769225,
+    "none_change": -28.90625,
+    "counts": {
+     "unc_to_related": 2,
+     "unc_to_none": 0,
+     "none_to_related": 0,
+     "related_to_none": 0,
+     "unc_src": 2077,
+     "none_src": 962,
+     "rel_src": 289,
+     "decided_src": 1251
+    },
+    "src_counts": {
+     "Direct": 121,
+     "Substitute": 92,
+     "Partial": 76,
+     "Uncertain": 2077,
+     "None": 962
+    },
+    "dst_counts": {
+     "Direct": 23,
+     "Substitute": 7,
+     "Partial": 0,
+     "Uncertain": 3298,
+     "None": 0
+    }
+   }
+  },
+  "W3_A_to_C": {
+   "detail": [
+    [
+     37,
+     0,
+     1,
+     79,
+     4
+    ],
+    [
+     1,
+     13,
+     0,
+     70,
+     8
+    ],
+    [
+     4,
+     0,
+     0,
+     70,
+     2
+    ],
+    [
+     8,
+     0,
+     4,
+     1037,
+     1028
+    ],
+    [
+     1,
+     1,
+     0,
+     63,
+     897
+    ]
+   ],
+   "merged": [
+    [
+     56,
+     219,
+     14
+    ],
+    [
+     12,
+     1037,
+     1028
+    ],
+    [
+     2,
+     63,
+     897
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 59.61538461538461,
+    "merged_agree": 59.79567307692308,
+    "unc_resolved": 50.07221954742417,
+    "unc_created": 22.54196642685851,
+    "unc_to_related": 0.5777563793933558,
+    "unc_to_none": 49.49446316803081,
+    "none_to_related": 0.2079002079002079,
+    "related_to_none": 4.844290657439446,
+    "src_decidable": 37.59014423076923,
+    "dst_decidable": 60.36658653846154,
+    "decidable_change": 22.776442307692307,
+    "related_change": -6.580528846153845,
+    "none_change": 29.356971153846153,
+    "counts": {
+     "unc_to_related": 12,
+     "unc_to_none": 1028,
+     "none_to_related": 2,
+     "related_to_none": 14,
+     "unc_src": 2077,
+     "none_src": 962,
+     "rel_src": 289,
+     "decided_src": 1251
+    },
+    "src_counts": {
+     "Direct": 121,
+     "Substitute": 92,
+     "Partial": 76,
+     "Uncertain": 2077,
+     "None": 962
+    },
+    "dst_counts": {
+     "Direct": 51,
+     "Substitute": 14,
+     "Partial": 5,
+     "Uncertain": 1319,
+     "None": 1939
+    }
+   }
+  },
+  "W3_B_to_C": {
+   "detail": [
+    [
+     23,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     7,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     28,
+     7,
+     5,
+     1319,
+     1939
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "merged": [
+    [
+     30,
+     0,
+     0
+    ],
+    [
+     40,
+     1319,
+     1939
+    ],
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "metrics": {
+    "detail_agree": 40.53485576923077,
+    "merged_agree": 40.53485576923077,
+    "unc_resolved": 60.006064281382656,
+    "unc_created": 0.0,
+    "unc_to_related": 1.212856276531231,
+    "unc_to_none": 58.79320800485142,
+    "none_to_related": null,
+    "related_to_none": 0.0,
+    "src_decidable": 0.9014423076923066,
+    "dst_decidable": 60.36658653846154,
+    "decidable_change": 59.46514423076923,
+    "related_change": 1.2019230769230769,
+    "none_change": 58.26322115384615,
+    "counts": {
+     "unc_to_related": 40,
+     "unc_to_none": 1939,
+     "none_to_related": 0,
+     "related_to_none": 0,
+     "unc_src": 3298,
+     "none_src": 0,
+     "rel_src": 30,
+     "decided_src": 30
+    },
+    "src_counts": {
+     "Direct": 23,
+     "Substitute": 7,
+     "Partial": 0,
+     "Uncertain": 3298,
+     "None": 0
+    },
+    "dst_counts": {
+     "Direct": 51,
+     "Substitute": 14,
+     "Partial": 5,
+     "Uncertain": 1319,
+     "None": 1939
+    }
+   }
+  }
+ }
+}

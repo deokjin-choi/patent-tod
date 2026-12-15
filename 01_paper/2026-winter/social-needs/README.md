@@ -25,6 +25,7 @@
 | [crop_operations.md](crop_operations.md) | 작물 생산의 작업 순서. 킬로사 마을의 작업별 시간, 골로모티의 옥수수·땅콩 인일, LSMS-ISA가 필지 노동을 나눈 세 칸. |
 | [weeding_operations.md](weeding_operations.md) | 제초 작업의 현장 방식, 노동 부담, 기존 기계화의 한계, 품팔이와의 구분. 팔롬베, 탄자니아 남부·음베야, 중부 말라위. |
 | [social_needs_functional_requirements_why_weed.md](social_needs_functional_requirements_why_weed.md) | 가구 대조에서 제초 기능 W1–W3로 이어지는 경로. |
+| [africa-smallholder-weeding-constraints.md](africa-smallholder-weeding-constraints.md) | 이후 TOD의 CONSTRAIN에 쓸 소농 제약, 필터, 후보 가설. 기회를 확정하지 않는다. |
 | [results/](results/) | 표(`tables/`)와 그림(`figures/`). |
 
 재현 코드는 `04_src/social_needs/`에 있다.

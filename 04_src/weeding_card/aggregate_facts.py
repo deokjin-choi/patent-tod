@@ -3,15 +3,18 @@
 모델은 사실만 답한다. 관계 이름은 derive_relation 이 붙인다.
 yes 는 채택 가능한 근거가 있다는 뜻이다. no 는 근거를 확인하지 못했다는 뜻이고,
 그 사실이 거짓이라는 증명은 아니다. 그래서 채택되지 않은 사실만으로
-object, action, outcome 을 no 로 두지 않는다.
+object, action, outcome 을 no 로 두지 않는다. 관련 사실이 비면 칸은 unclear 이고
+관계는 대개 uncertain 이다.
+
+다만 칸을 채울 때는 채택된 사실의 질문 문장이 이미 말하는 함의를 쓴다.
+예: W1_removed 는 이미 난 잡초를 다루므로 대상 yes 로 올린다.
 
 인용 검사가 보는 것은 그 문장이 가리킨 기능 또는 효과에 있는가다.
 그 문장이 사실을 의미적으로 지지하는지는 보지 않는다. 그 판단은 프롬프트의 질문이다.
 문제 문장은 발명이 기능이나 결과를 달성했다는 근거가 아니다.
 
-청구 지지는 행위와 결과를 정하는 사실의 기능에 청구 참조가 있는가다.
-대상을 가리키는 보조 기능의 청구만으로는 참이 되지 않는다.
-relation 이 none 이라는 이유만으로 참이 되지 않는다.
+청구 지지는 행위·결과를 정하는 채택 사실 가운데 청구 참조가 있는 기능이
+하나라도 있으면 참이다. 효과 단독은 청구 지지가 아니다.
 청구 참조는 법적 권리범위 전체를 입증하지 않는다.
 """
 
@@ -116,16 +119,16 @@ def _function_ids(card: dict, facts: dict, keys: list[str]) -> list[int]:
 
 
 def claim_supported_for(card: dict, facts: dict, keys: list[str]) -> bool:
-    """결정 사실이 올라간 기능마다 청구 참조가 있어야 한다. 효과 단독은 청구 지지가 아니다."""
+    """결정 사실 중 청구 참조가 있는 기능이 하나라도 있으면 참. 효과 단독은 청구 지지가 아니다."""
     by_id = {fn.get("id"): fn for fn in card.get("functions") or []}
-    backed = []
     for key in keys:
         info = inspect_fact(card, facts, key)
         if info["status"] != "accepted" or not info["function_id"]:
             continue
         claim = (by_id.get(info["function_id"]) or {}).get("claim")
-        backed.append(claim not in (None, "", "none"))
-    return bool(backed) and all(backed)
+        if claim not in (None, "", "none"):
+            return True
+    return False
 
 
 def _same_mechanism(card: dict, facts: dict, keys: list[str]) -> bool:
@@ -176,9 +179,11 @@ def _w1(card: dict, facts: dict) -> dict:
     removed = accepted(card, facts, "W1_removed")
     ids = _ids(card, facts, ["W1_emerged_weed", "W1_seed_only", "W1_scrape_soil", "W1_cut_root", "W1_shoot_only", "W1_weed_cut", "W1_other_principle", "W1_removed"])
     claim_ok = claim_supported_for(card, facts, DECISIVE["W1"])
-    if seed_only and not emerged:
+    # removed/other/cut/shoot 질문 문장은 이미 난 잡초를 말한다. scrape·weed_cut 만으로는 올리지 않는다.
+    named = emerged or removed or other or shoot or cut_root
+    if seed_only and not named:
         return _task("no", "unclear", "unclear", ids, claim_ok)
-    obj = "yes" if emerged else "unclear"
+    obj = "yes" if named else "unclear"
     if scrape and cut_root:
         act = "yes"
     elif shoot or weed_cut or scrape or cut_root:
@@ -195,23 +200,21 @@ def _w2(card: dict, facts: dict) -> dict:
     weed = accepted(card, facts, "W2_weed")
     soil_move = accepted(card, facts, "W2_soil_moves_to_ridge")
     displaced = accepted(card, facts, "W2_soil_displaced")
+    other = accepted(card, facts, "W2_other_burial_principle")
     buried = accepted(card, facts, "W2_weed_in_soil")
     ids = _ids(card, facts, ["W2_weed", "W2_soil_moves_to_ridge", "W2_soil_displaced", "W2_other_burial_principle", "W2_weed_in_soil"])
     claim_ok = claim_supported_for(card, facts, DECISIVE["W2"])
-    obj = "yes" if weed or buried else "unclear"
+    # other 질문 문장은 잡초를 진흙에 누르거나 섞는 것이다.
+    obj = "yes" if weed or buried or other else "unclear"
     if soil_move:
         act = "yes"
     elif displaced:
         act = "incomplete"
-    elif buried:
-        # 농민의 흙 이동이 없고 잡초가 흙 속에 있으면 행위는 다른 것이다.
-        # 다른 매몰 원리를 모델이 골랐는지는 이 칸을 바꾸지 않는다.
+    elif other or buried:
         act = "no"
     else:
         act = "unclear"
     out = "yes" if buried else "unclear"
-    # 직접 수행만 흙 이동과 매몰이 같은 기능일 것을 요구한다.
-    # 효과 근거는 기능 id 가 없으므로 행위 기능과 다른 기작으로 보지 않는다.
     same = True
     if act == "yes" and out == "yes" and not _same_mechanism(card, facts, ["W2_soil_moves_to_ridge", "W2_weed_in_soil"]):
         out = "unclear"
@@ -226,8 +229,10 @@ def _w3(card: dict, facts: dict) -> dict:
     other = accepted(card, facts, "W3_other_selective")
     ids = _ids(card, facts, ["W3_between_crop", "W3_spares_crop", "W3_physical_selective", "W3_other_selective"])
     claim_ok = claim_supported_for(card, facts, DECISIVE["W3"])
-    obj = "yes" if between else "unclear"
-    if physical and between:
+    # physical 질문 문장은 작물 사이 잡초를 이미 말한다.
+    between_eff = between or physical
+    obj = "yes" if between_eff else "unclear"
+    if physical and between_eff:
         act = "yes"
     elif other and not physical:
         act = "no"

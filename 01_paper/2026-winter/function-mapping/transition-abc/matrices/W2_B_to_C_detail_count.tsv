@@ -1,0 +1,7 @@
+From / To	Direct	Substitute	Partial	Uncertain	None	Total
+Direct	0	0	0	0	0	0
+Substitute	0	8	3	1	2	14
+Partial	0	5	47	26	149	227
+Uncertain	2	1	7	462	2615	3087
+None	0	0	0	0	0	0
+Total	2	14	57	489	2766	3328

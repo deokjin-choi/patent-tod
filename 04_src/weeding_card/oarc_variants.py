@@ -1,10 +1,8 @@
-"""사실에서 Object, Action, Result, Claim 칸을 만드는 대안.
+"""사실에서 Object, Action, Result, Claim 칸을 만드는 대안(기록용).
 
 관계 이름은 derive_relation 그대로다. 인용 검사도 aggregate_facts 그대로다.
-baseline 은 _w1, _w2, _w3 와 같다. 이 파일은 그 함수를 바꾸지 않는다.
-
-대안은 채택된 사실의 질문 문장이 이미 말하는 함의만 칸에 반영한다.
-근거가 없다는 이유만으로 unclear 를 incomplete 나 yes 로 올리지 않는다.
+현재 aggregate_facts._w1/_w2/_w3 는 obj 함의·claim_any 만 반영한다(부재→none 없음).
+이 파일의 baseline 은 그 함수를 그대로 부른다. 나머지 이름은 과거 비교용이다.
 """
 
 from __future__ import annotations

@@ -192,6 +192,47 @@ class AggregateFactsTest(unittest.TestCase):
         self.assertEqual(got["outcome_match"], "unclear")
         self.assertNotEqual(got["relation"], "direct")
 
+    def test_removed_without_emerged_can_be_substitute(self):
+        quote = "the roller crushes emerged weeds until they die"
+        card = card_with(fn(1, quote))
+        facts = blank()
+        facts["W1_other_principle"] = fact("yes", 1, "[C1]", quote)
+        facts["W1_removed"] = fact("yes", 1, "[C1]", quote)
+        got = aggregate(card, facts)["W1"]
+        self.assertEqual(got["object_match"], "yes")
+        self.assertEqual(got["action_match"], "no")
+        self.assertEqual(got["outcome_match"], "yes")
+        self.assertEqual(got["relation"], "substitute")
+
+    def test_weed_name_alone_stays_uncertain_for_w2(self):
+        quote = "the blade removes weeds from the field surface"
+        card = card_with(fn(1, quote))
+        facts = blank()
+        facts["W2_weed"] = fact("yes", 1, "[C1]", quote)
+        got = aggregate(card, facts)["W2"]
+        self.assertEqual(got["object_match"], "yes")
+        self.assertEqual(got["action_match"], "unclear")
+        self.assertEqual(got["outcome_match"], "unclear")
+        self.assertEqual(got["relation"], "uncertain")
+
+    def test_physical_selective_implies_between_for_w3_object(self):
+        quote = "a finger weeder pulls weeds that stand between crop plants"
+        card = card_with(fn(1, quote))
+        facts = blank()
+        facts["W3_physical_selective"] = fact("yes", 1, "[C1]", quote)
+        facts["W3_spares_crop"] = fact("yes", 1, "[C1]", quote)
+        got = aggregate(card, facts)["W3"]
+        self.assertEqual(got["object_match"], "yes")
+        self.assertEqual(got["action_match"], "yes")
+        self.assertEqual(got["outcome_match"], "yes")
+        self.assertEqual(got["relation"], "direct")
+
+    def test_empty_w3_facts_stay_uncertain(self):
+        card = card_with(fn(1, "a handle joins two tool heads"))
+        got = aggregate(card, blank())["W3"]
+        self.assertEqual(got["object_match"], "unclear")
+        self.assertEqual(got["relation"], "uncertain")
+
 
 if __name__ == "__main__":
     unittest.main()
