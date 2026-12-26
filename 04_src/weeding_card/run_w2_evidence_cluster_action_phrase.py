@@ -406,6 +406,19 @@ Gemma 명칭은 저장값을 고치지 않았다. C01과 C04는 둘 다 `잡초 
 ## 9. 산출 파일
 """
     text = text.replace("## 8. 산출 파일", comparison, 1)
+    section_path = OUT / "07_stable_section.md"
+    if section_path.exists() and "## 9. 카드 속성 기술현황" not in text:
+        section = section_path.read_text(encoding="utf-8").rstrip() + "\n"
+        text = text.replace("## 9. 산출 파일", section + "\n## 10. 산출 파일", 1)
+        extra = (
+            "- 8절 군집 카드 속성: `07_stable_card_status.csv`, `07_stable_center_means.csv`, "
+            "`07_stable_patent_attributes.csv`, `07_stable_form_factor.csv`, `07_stable_power_source.csv`, "
+            "`07_stable_host_dependency.csv`, `07_stable_operating_environment.csv`, "
+            "`07_stable_infrastructure_requirements.csv`\n"
+            "- 8절 군집 집계 코드: `04_src/weeding_card/build_w2_action_phrase_card_status.py`\n"
+            "- 그림: `figures/`"
+        )
+        text = text.replace("- 그림: `figures/`", extra, 1)
     REPORT_PATH.write_text(text, encoding="utf-8")
     FIG_PAPER.mkdir(parents=True, exist_ok=True)
     for name in (
