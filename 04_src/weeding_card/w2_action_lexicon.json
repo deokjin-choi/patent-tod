@@ -1,0 +1,97 @@
+{
+  "version": "2026-12-24-v1",
+  "note": "Built from the 97 W2 Related evidence quotes. weeding alone is not a category. After the first pass, unmatched quotes added removes weeds and weed layer at the bottom; rolling down, pokes, and combating weeds were added as synonyms seen in the same quotes.",
+  "negation_window": ["not", "without", "instead of", "no"],
+  "categories": {
+    "COVER_FILL": [
+      "\\bthrow(?:s|n|ing)?\\b",
+      "\\btopsoil\\b",
+      "\\bcover(?:s|ed|ing)?\\b",
+      "\\bheap(?:s|ed|ing)?\\b",
+      "\\bfill(?:s|ed|ing)?\\b",
+      "\\bearth(?:ing)? up\\b"
+    ],
+    "RIDGE_HILL": [
+      "\\bridging\\b",
+      "\\bridg(?:e|ing) up\\b",
+      "\\bridge forming\\b",
+      "\\bridging operation\\b",
+      "\\bhilling\\b",
+      "\\bearth(?:ing)? up\\b"
+    ],
+    "BURY_PRESS": [
+      "\\bbur(?:y|ies|ied|ying)\\b",
+      "\\bpress(?:es|ed|ing)?\\b",
+      "\\blandfill\\b",
+      "\\bimbed(?:s|ded|ding)?\\b",
+      "\\bembed(?:s|ded|ding)?\\b",
+      "\\bnuzzled\\b",
+      "\\bunderground\\b",
+      "\\bunder soil\\b",
+      "\\bcompact(?:s|ed|ing)?\\b",
+      "\\bplough(?:ed|ing)? under\\b",
+      "\\bplow(?:ed|ing)? into\\b",
+      "\\boverturn(?:s|ed|ing)?\\b",
+      "\\broll(?:s|ed|ing)? and bur(?:y|ies|ied|ying)\\b",
+      "\\broll(?:s|ed|ing)? (?:the )?weeds\\b",
+      "\\brolled and buried\\b",
+      "\\bpok(?:e|es|ed|ing)\\b",
+      "\\bweed layer\\b.{0,60}\\bat the bottom\\b"
+    ],
+    "MIX_CRUSH": [
+      "\\bmix(?:es|ed|ing)?\\b",
+      "\\badmix(?:es|ed|ing)?\\b",
+      "\\bsmash(?:es|ed|ing)?\\b",
+      "\\bcrush(?:es|ed|ing)?\\b",
+      "\\bpulveri[sz]e(?:s|d)?\\b",
+      "\\bdoping\\b",
+      "\\bflatten(?:s|ed|ing)?\\b"
+    ],
+    "CUT_PULL": [
+      "\\bweeds cut\\b",
+      "\\bcut(?:s|ting)? (?:the |and removed )?weeds\\b",
+      "\\bcutting\\b",
+      "\\bchop(?:s|ped|ping)?\\b",
+      "\\bpull(?:s|ed|ing)?(?: up)?\\b",
+      "\\bpluck(?:s|ed|ing)?\\b",
+      "\\bhoe(?:s|d|ing)?\\b",
+      "\\bhoing\\b",
+      "\\bhoed up\\b",
+      "\\beliminating weeds\\b",
+      "\\bremov(?:e|es|ed|ing) weeds\\b",
+      "\\bcombat(?:s|ed|ing)? weeds\\b"
+    ],
+    "LOOSEN_TILL": [
+      "\\bloosen(?:s|ed|ing)?\\b",
+      "\\bloose\\b",
+      "\\bplough(?:s|ed|ing|share)?\\b",
+      "\\bplow(?:s|ed|ing)?\\b",
+      "\\btill(?:s|ed|ing|age|er)?\\b",
+      "\\binter-?tillage\\b",
+      "\\brotary\\b",
+      "\\bturn(?:s|ed|ing)?(?: over)?\\b",
+      "\\bbreak(?:s|ing)?(?: up| soil| and)?\\b",
+      "\\bbroken soil\\b",
+      "\\bbreaking ground\\b",
+      "\\bdig(?:s|ging)?\\b",
+      "\\bdug(?:-out)?\\b",
+      "\\bshovel(?:s|ed|ing)?\\b",
+      "\\bscarifiers?\\b",
+      "\\bcolters?\\b",
+      "\\bflip(?:s|ped)?\\b",
+      "\\bcut into the soil\\b",
+      "\\bplaner\\b",
+      "\\brolling down\\b"
+    ],
+    "DITCH_FURROW": [
+      "\\bditch(?:es|ing)?\\b",
+      "\\bfurrow(?:s)?\\b"
+    ],
+    "SHIFT_SOIL": [
+      "\\bshift(?:s|ed|ing)?\\b",
+      "\\bpush(?:es|ed|ing)?\\b",
+      "\\bsoil moves\\b",
+      "\\bplaned layer of soil moves\\b"
+    ]
+  }
+}
