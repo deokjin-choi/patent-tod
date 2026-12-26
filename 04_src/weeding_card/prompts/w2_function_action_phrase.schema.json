@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "action_phrase",
+    "actions",
+    "object",
+    "place_or_result",
+    "dropped_means",
+    "status"
+  ],
+  "properties": {
+    "action_phrase": {"type": "string"},
+    "actions": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "object": {"type": "string"},
+    "place_or_result": {"type": "string"},
+    "dropped_means": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ok", "no_action", "unclear"]
+    }
+  }
+}
