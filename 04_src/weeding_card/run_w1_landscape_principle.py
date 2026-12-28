@@ -568,6 +568,24 @@ def run_report() -> None:
     for pid, name in PRINCIPLE_KO.items():
         lines.append(f"| {pid} | {name} |")
     lines.append("")
+    lines.append("각 상위 원리 아래는 1차로 나눈 action_phrase 군집이다. 군집을 합친 새 이름이 아니다.")
+    lines.append("")
+    lines.append("```")
+    mapped_sorted = mapped.copy()
+    mapped_sorted["_ord"] = mapped_sorted["cluster_id"].map(cluster_sort_key)
+    mapped_sorted = mapped_sorted.sort_values("_ord")
+    for i, (pid, name) in enumerate(PRINCIPLE_KO.items()):
+        if i:
+            lines.append("")
+        lines.append(f"{pid} {name}")
+        sub = mapped_sorted[mapped_sorted["principle_id"] == pid]
+        if sub.empty:
+            lines.append("--- (없음)")
+            continue
+        for rec in sub.to_dict("records"):
+            lines.append(f"--- {rec['cluster_id']} {rec['mechanism_name_ko']}")
+    lines.append("```")
+    lines.append("")
     lines.append("## 2. 특허 기준 현황")
     lines.append("")
     lines.append(
