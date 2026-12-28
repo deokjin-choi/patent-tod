@@ -70,6 +70,44 @@ def card_pass() -> tuple[str, dict]:
     return system, schema
 
 
+def card_pass_v6_original() -> tuple[str, dict]:
+    """v6 원문 카드. (시스템 프롬프트, 카드 스키마)."""
+    folder = PROMPT_DIR / "v6"
+    schema = json.loads((folder / "card_v6.schema.json").read_text(encoding="utf-8"))
+    labels = json.loads((folder / "labels_v6.json").read_text(encoding="utf-8"))
+    blocks = []
+    for path, values in enum_paths(schema).items():
+        entry = labels.get(path)
+        if entry is None or set(entry["values"]) != set(values):
+            raise ValueError(f"선택지 정의가 스키마와 다르다: {path}")
+        lines = [f"**{entry['title']}**"]
+        lines += [f"- `{v}`: {entry['values'][v]}" for v in values]
+        blocks.append("\n".join(lines))
+    system = (folder / "card_pass.md").read_text(encoding="utf-8").strip().replace(
+        "{{OPTIONS}}", "\n\n".join(blocks)
+    )
+    return system, schema
+
+
+def _v6_english_schema() -> dict:
+    folder = PROMPT_DIR / "v6"
+    return json.loads((folder / "card_v6_english.schema.json").read_text(encoding="utf-8"))
+
+
+def card_to_english_v6() -> tuple[str, dict]:
+    """v6 영어 카드. (시스템 프롬프트, 영어 카드 스키마)."""
+    folder = PROMPT_DIR / "v6"
+    system = (folder / "card_to_english.md").read_text(encoding="utf-8").strip()
+    return system, _v6_english_schema()
+
+
+def card_english_repair_v6() -> tuple[str, dict]:
+    """v6 영어 카드 보정. (시스템 프롬프트, 영어 카드 스키마)."""
+    folder = PROMPT_DIR / "v6"
+    system = (folder / "card_english_repair.md").read_text(encoding="utf-8").strip()
+    return system, _v6_english_schema()
+
+
 def shuffle_fill_order(rng: random.Random | None = None) -> list[str]:
     """F1–F4 채움 순서를 한 번 섞는다."""
     order = list(SUBFUNCTIONS)

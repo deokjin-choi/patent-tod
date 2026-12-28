@@ -1,0 +1,99 @@
+patent_id,title,W1_relation,W1_action,principle_ids,cluster_ids,form_factor,power_source,constrain_overall,constrain_power,constrain_form,tracks,singleton_clusters
+US10058087B2,"Apparatus, system and method for mechanical, selective weed control in mature and establishing crops including turfgrasses",substitute,no,P2|P5,C03|C05,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US10070571B1,Tool attachment for weed and debris removal,partial,incomplete,P6,C13,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action|out_of_scope_hold,
+US10327371B2,Crabgrass and weed EXtracTOR drill bit,partial,incomplete,P1,C01|C12,component_only,"[""battery_electric"", ""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US10561136B2,Phragmites mechanical DNA plant repair stimulation and rain collection method to cause reed and rhizome death,partial,incomplete,P2,C28,not_specified,"[""not_specified""]",hold,hold,hold,partial_incomplete_action|weak_signal,C28
+US10602663B2,Aquatic vegetation harvesting system,partial,incomplete,P6,C18,self_propelled_harvester,"[""not_specified""]",fail,hold,fail,partial_incomplete_action|out_of_scope_hold,
+US10772316B2,"Apparatus, system and method for mechanical, selective weed control in mature and establishing crops including turfgrasses",substitute,no,P5,C29,component_only,"[""not_specified""]",hold,hold,hold,weak_signal,C29
+US11134608B2,Method and machine for plant cultivation on a field,partial,incomplete,P1|P4,C01|C14|C19,self_propelled_harvester,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US11382252B1,Hand operated weeding tool,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US11596140B2,Vine removal device,substitute,no,P5,C27,handheld_tool,"[""human_power""]",pass,pass,pass,weak_signal,C27
+US11606905B2,Crop canopy gleaning machine,partial,incomplete,P2,C05,self_propelled_harvester,"[""combustion_engine""]",fail,fail,fail,partial_incomplete_action,
+US12185712B2,Light concentration weeding system,substitute,no,P2,C10,component_only,"[""battery_electric""]",hold,hold,hold,related_other,
+US12225895B2,Weed control,substitute,no,P3,C30,handheld_tool,"[""battery_electric"", ""grid_electric""]",fail,fail,pass,substitute_alternative|weak_signal,C30
+US12232489B2,Device for performing electrostatic weeding,substitute,no,P3,C09|C32,handheld_tool,"[""battery_electric"", ""grid_electric""]",fail,fail,pass,substitute_alternative|weak_signal,C32
+US12256725B2,System for controlling the growth of weeds,substitute,no,P3,C20|C25,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US12295358B2,System and method for autonomous detection of plant matter and selective action on plant matter in an agriculture field,partial,incomplete,,,self_propelled_harvester,"[""not_specified""]",fail,hold,fail,partial_incomplete_action|unclustered_related,
+US12471588B1,Weed control module and device and method for laser-based weed control,substitute,no,P2,C10,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US12714105B2,Herbicidal mixtures and compositions and methods of use,substitute,no,P5,C24,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US20050262761A1,Mobile field scorching apparatus,substitute,no,P3,C33,tractor_mounted_or_towed,"[""combustion_engine"", ""battery_electric""]",fail,fail,fail,substitute_alternative|weak_signal,C33
+US20060265946A1,Electronic communication device with multiple electrodes to electrocute noxious plants,substitute,no,P3,C09,tractor_mounted_or_towed,"[""combustion_engine"", ""tractor_pto_or_hydraulics""]",fail,fail,fail,substitute_alternative,
+US20060289178A1,Weed puller,partial,incomplete,P1,C06,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20080105444A1,Hand-Held Foot Activated Extractor,partial,incomplete,P1,C04,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20080149358A1,Cultivator kit,partial,incomplete,P1,C02,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US20080172801A1,Gardening tool,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20080264655A1,Combination garden tool,partial,incomplete,P2,C05,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20090101374A1,Weed removal garden hand tool,partial,incomplete,P1,C08,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20090283281A1,"Multipurpose gardening and weeding tool that enables the user to easily and effectively remove dandelions and other unwanted weeds in and around yards, around shrubbery, and in and around vegetable and flower gardens",partial,incomplete,P1,C08,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20110232180A1,Method of applying calcium magnesium acetate to affect growth of unwanted broadleaf weeds in lawn grasses,substitute,no,P4,C21,not_specified,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US20110278030A1,Weeding method and apparatus,partial,incomplete,P1|P2,C05|C08,tractor_mounted_or_towed,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US20120103640A1,Weed Stomping Tool,substitute,no,P2,C10,handheld_tool,"[""human_power""]",pass,pass,pass,related_other,
+US20120261148A1,Machete rake,partial,incomplete,P1|P5,C01|C07,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20130075118A1,Soil cultivation tool device,partial,incomplete,P1|P5,C07|C22,not_specified,"[""human_power"", ""other""]",hold,pass,hold,partial_incomplete_action,
+US20130081832A1,Crack and crevice weeder tool,partial,incomplete,P6,C13,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action|out_of_scope_hold,
+US20130270496A1,Weed pulling tool,partial,incomplete,P1|P2,C01|C05,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20140027136A1,Weed remover,partial,incomplete,P1,C02|C19|C31,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action|weak_signal,C31
+US20140083726A1,Drill Driven Weed Removal Tool,partial,incomplete,P1,C01,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US20150034889A1,Weed Removal Tool,substitute,no,P1|P5,C08|C17,handheld_tool,"[""not_specified""]",hold,hold,pass,related_other,
+US20150075066A1,Unwanted plant removal system having variable optics,substitute,no,P3,C34,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative|weak_signal,C34
+US20150264855A1,Garden Tool for Weed Removal,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20150271979A1,Weed Extraction Tool Device,partial,incomplete,P1,C02,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20150313075A1,Weed Removal and Plant Transplanting Tool,partial,incomplete,P1,C08,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20150327535A1,Selectively Eradicating Plants,partial,incomplete,P3,C09,tractor_mounted_or_towed,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US20150373896A1,Garden Tool,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20170208730A1,Flex roller-crimper for improved management and termination of cover crops and other plant material,substitute,no,P2,C26,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US20170215404A1,"Apparatus, System and Method for Mechanical, Selective Plant Removal in Mature and Establishing Crops Including Turfgrasses",partial,incomplete,P1|P5,C03|C11,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US20170238460A1,Weeding Robot and Method,partial,incomplete,P5,C07,mobile_robot,"[""battery_electric""]",fail,hold,fail,partial_incomplete_action,
+US20170290324A1,Spike Attachment for Steam Weed Killing Apparatus,substitute,no,P1|P3,C02|C23,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US20170295712A1,Hand-held weed extractor and cultivator,partial,incomplete,P1,C04,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20170311531A1,System for removing implanted objects from the ground,substitute,no,P1,C35,handheld_tool,"[""human_power""]",pass,pass,pass,weak_signal,C35
+US20180139948A1,Aquatic plant treatment method and apparatus with flotation containment chamber,substitute,no,P6,C16,component_only,"[""not_specified""]",hold,hold,hold,out_of_scope_hold,
+US20180177115A1,Multipurpose Planting Hand Tool,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20180184568A1,Gardening Tool,partial,incomplete,P1,C01,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20190021206A1,"Finger weeding tool for a soil cultivation device, method for mechanically fighting weeds in row plantings",direct,yes,P5,C07,component_only,"[""not_specified""]",hold,hold,hold,direct_reference,
+US20190183025A1,Weed Removal System,partial,incomplete,P1,C02,component_only,"[""human_power""]",hold,pass,hold,partial_incomplete_action,
+US20210112803A1,Shoe Mounted Weeding Assembly,partial,incomplete,P1,C01,component_only,"[""human_power""]",hold,pass,hold,partial_incomplete_action,
+US20210153496A1,Weed Killing Apparatus Using Radio Frequency Energy and Matching Circuits,substitute,no,P3,C09,not_specified,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US20210227825A1,Safener,substitute,no,P5,C03,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US20210235607A1,Plant weeding device,direct,yes,P1,C06,handheld_tool,"[""not_specified""]",hold,hold,pass,direct_reference,
+US20220030754A1,Oscillating Weeder,substitute,no,P1,C15,handheld_tool,"[""battery_electric"", ""grid_electric""]",fail,fail,pass,related_other,
+US20220061326A1,Method for controlling weed,substitute,no,P4,C14,not_specified,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US20220202004A1,Controlling Undesirable Plants Using Electrical Energy,substitute,no,P3,C36,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative|weak_signal,C36
+US20220361475A1,System and method for maintenance of way,substitute,no,P3,C20,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative,
+US20220400605A1,Tool to remove weeds,partial,incomplete,P1|P5,C03|C12,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20230021925A1,Weeding machine and weeding method for seedlings in paddy field,partial,incomplete,P2|P5,C05|C07,tractor_mounted_or_towed,"[""tractor_pto_or_hydraulics""]",fail,fail,fail,partial_incomplete_action,
+US20230147964A1,Weed removal tool,partial,incomplete,P1|P5,C04|C17,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20230172100A1,Weeding apparatus,partial,incomplete,P1,C12,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20230189681A1,Vehicles and methods for treating an agricultural field,partial,incomplete,P5,C24,self_propelled_harvester,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US20230200273A1,Adaptable and adjustable ground-contact operated weed pulling device,substitute,no,P1,C15,handheld_tool,"[""human_power""]",pass,pass,pass,related_other,
+US20230403961A1,Multi-purpose weeding device,partial,incomplete,P1,C02,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US20240049699A1,"Methods, Systems and Apparatus to Extract One or More Weeds",partial,incomplete,P1,C01,component_only,"[""battery_electric""]",hold,hold,hold,partial_incomplete_action,
+US20240074429A1,Apparatus and method for electrically killing plants,substitute,no,P5,C03,not_specified,"[""not_specified""]",hold,hold,hold,related_other,
+US20240180142A1,Collaborative robot network with hybrid electro-mechanical plant management methods,partial,incomplete,P1,C06,mobile_robot,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US20240196772A1,Intra-row weeding method for agricultural crops in the immediate vicinity of the roots thereof,partial,incomplete,,,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action|unclustered_related,
+US20240324582A1,Method and system for invasive vine removal from trees,substitute,no,P6,C37,not_specified,"[""not_specified""]",hold,hold,hold,out_of_scope_hold,C37
+US20240389590A1,Agrochemical composition comprising a combination of herbicide active ingredients,substitute,no,P5,C03,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US20240407276A1,Rotary weed removal tool,partial,incomplete,P1,C02|C04,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US20250008942A1,"Method and device for controlling plants, pest and weed populations in frozen soil",substitute,no,P3|P5,C03|C25|C38,not_specified,"[""not_specified""]",hold,hold,hold,substitute_alternative|weak_signal,C38
+US20250040534A1,Mechanical Device to Selectively Defoliate Lawn Weeds,partial,incomplete,P1,C11,walk_behind_or_pushed,"[""battery_electric"", ""combustion_engine"", ""tractor_pto_or_hydraulics""]",fail,fail,hold,partial_incomplete_action,
+US20250057145A1,Plant Wraps for Killing Individual Weeds and Method of Use,substitute,no,P3|P5,C23|C39,handheld_tool,"[""human_power""]",pass,pass,pass,substitute_alternative|weak_signal,C39
+US20250072307A1,Plant removal tool and method,substitute,no,P1|P5,C06|C40,component_only,"[""not_specified""]",hold,hold,hold,weak_signal,C40
+US20250176449A1,Agricultural Weed Removal System,partial,incomplete,P1,C11,component_only,"[""not_specified""]",hold,hold,hold,partial_incomplete_action,
+US20250204512A1,Weed burner,substitute,no,P5,C03,handheld_tool,"[""battery_electric""]",hold,hold,pass,related_other,
+US20250366461A1,Weed Control Device and Method,substitute,no,P2|P5,C05|C07,component_only,"[""not_specified""]",hold,hold,hold,related_other,
+US20260007131A1,Herbicidal composition containing difluorobutenoic acid amide compound,substitute,no,P4|P5,C03|C41,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative|weak_signal,C41
+US20260020555A1,System and Method for a Fence Trimmer,partial,incomplete,P2,C42,component_only,"[""tractor_pto_or_hydraulics""]",fail,fail,hold,partial_incomplete_action|weak_signal,C42
+US20260060160A1,"Hoeing device intended to be towed, comprising a deformable parallelogram carrying at least one hoeing element",partial,incomplete,P1,C02,tractor_mounted_or_towed,"[""not_specified""]",fail,hold,fail,partial_incomplete_action,
+US20260114350A1,Weeding Apparatus,substitute,no,P1,C02|C04,not_specified,"[""not_specified""]",hold,hold,hold,related_other,
+US7083001B1,"Multipurpose, hand held, weed extracting, garden tool",partial,incomplete,P1,C08,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US7281740B1,Debris collection and vegetation removal apparatus,partial,incomplete,P1,C04|C22,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US7604067B1,Roller system for cover crop termination,substitute,no,P2,C26,tractor_mounted_or_towed,"[""not_specified""]",fail,hold,fail,related_other,
+US8555993B2,Multi-purpose landscaping tool,partial,incomplete,P1,C43,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action|weak_signal,C43
+US8613326B2,Weeder,substitute,no,P1,C02|C15,handheld_tool,"[""human_power""]",pass,pass,pass,related_other,
+US8813862B2,Electric weeder,partial,incomplete,P1|P5,C02|C44,handheld_tool,"[""battery_electric""]",hold,hold,pass,partial_incomplete_action|weak_signal,C44
+US9049812B1,System and method for removing vegetation from soil,partial,incomplete,P1,C06,component_only,"[""battery_electric""]",hold,hold,hold,partial_incomplete_action,
+US9149825B1,Sprinkler saver and grass killer device,substitute,no,P4|P6,C14|C45,component_only,"[""not_specified""]",hold,hold,hold,substitute_alternative|weak_signal,C45
+US9554496B1,Weeding tool system and method of use,partial,incomplete,P5,C07,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US9596796B2,Devices for removing vegetation from ground surfaces,partial,incomplete,P1,C06,handheld_tool,"[""human_power""]",pass,pass,pass,partial_incomplete_action,
+US9596840B1,Organic weed removal apparatus and system,substitute,no,P1,C04,tractor_mounted_or_towed,"[""not_specified""]",fail,hold,fail,related_other,
+US9736972B1,Weed extraction tool,direct,yes,P1,C04|C11,handheld_tool,"[""human_power""]",pass,pass,pass,direct_reference,

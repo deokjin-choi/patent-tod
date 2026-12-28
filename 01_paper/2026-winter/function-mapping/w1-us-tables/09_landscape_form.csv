@@ -1,0 +1,7 @@
+principle_id,principle_ko,n_patents,component_only,self_propelled_harvester,handheld_tool,tractor_mounted_or_towed,not_specified,mobile_robot,walk_behind_or_pushed
+P1,토양 작업·뿌리 절단·인발,52,12,1.0,32.0,3.0,2,1.0,1.0
+P2,지상부 절단·파쇄·압착,14,6,1.0,3.0,3.0,1,0.0,0.0
+P3,비기계 에너지·열,13,5,0.0,3.0,3.0,2,0.0,0.0
+P4,화학·약제,5,2,1.0,0.0,0.0,2,0.0,0.0
+P5,동작 불충분 구절,25,10,1.0,9.0,1.0,3,1.0,0.0
+P6,W1 현장 밖 대상·환경,6,2,1.0,2.0,0.0,1,0.0,0.0

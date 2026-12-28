@@ -1,0 +1,136 @@
+cluster_id,rank_to_center,unit_id,patent_id,function_ids,evidence.quote,centroid_similarity,W1_relation,n_functions
+C01,1,U075,US20210112803A1,US20210112803A1#1,remove weeds from the ground,0.901797,partial,1
+C01,2,U070,US20180177115A1,US20180177115A1#1|US20180177115A1#2,collect and remove weeds and leaves,0.900316,partial,2
+C01,3,U054,US20150264855A1,US20150264855A1#1,remove weeds and weed roots,0.896442,partial,1
+C01,4,U072,US20180184568A1,US20180184568A1#2,loosen soil or remove weeds,0.868088,partial,1
+C01,5,U040,US20120261148A1,US20120261148A1#2|US20120261148A1#3,"cut, collect and dispose of weeds",0.863251,partial,2
+C01,6,U050,US20140083726A1,US20140083726A1#1,remove weeds and other undesired debris by engaging the weed and entire root system,0.855929,partial,1
+C01,7,U058,US20150373896A1,US20150373896A1#1,"loosen soil or remove weeds, roots, debris",0.850068,partial,1
+C01,8,U071,US20180184568A1,US20180184568A1#1,"loosen soil or remove weeds, roots, debris",0.850068,partial,1
+C01,9,U093,US20240049699A1,US20240049699A1#1,extract one or more weeds from the soil,0.847562,partial,1
+C01,10,U045,US20130270496A1,US20130270496A1#1,scoop up dirt and penetrate vegetation for disabling and removing weed,0.84619,partial,1
+C01,11,U004,US10327371B2,US10327371B2#1,remove various weeds and grasses,0.830623,partial,1
+C01,12,U029,US20080172801A1,US20080172801A1#1,pull weeds,0.82847,partial,1
+C01,13,U010,US11134608B2,US11134608B2#2,remove weeds on a field,0.822894,partial,1
+C01,14,U013,US11382252B1,US11382252B1#1,apparatus for removing weeds,0.807452,partial,1
+C02,1,U115,US20260060160A1,US20260060160A1#3,penetrate the soil and pull out the weeds,0.861605,partial,1
+C02,2,U123,US8613326B2,US8613326B2#2,entrap a weed beneath the soil and penetrate the soil,0.857556,substitute,1
+C02,3,U074,US20190183025A1,US20190183025A1#1,penetrate the ground adjacent to a weed and pry weed out,0.852855,partial,1
+C02,4,U092,US20230403961A1,US20230403961A1#1,penetrate the soil around the weed and dislodge it,0.848196,partial,1
+C02,5,U099,US20240407276A1,US20240407276A1#2,"thread into the soil, capture and uproot the weed",0.845631,partial,1
+C02,6,U028,US20080149358A1,US20080149358A1#3,drill into the soil and entangle weeds there around,0.842832,partial,1
+C02,7,U065,US20170290324A1,US20170290324A1#4,insert spikes into the ground to encircle a center of the weed,0.830509,substitute,1
+C02,8,U055,US20150271979A1,US20150271979A1#2,insert into a ground surface for removing weeds,0.820761,partial,1
+C02,9,U125,US8813862B2,US8813862B2#2,wrap roots of the weeds and the soil on the rods,0.733896,partial,1
+C02,10,U116,US20260114350A1,US20260114350A1#1,positioning a duct over a weed within soil,0.72838,substitute,1
+C02,11,U047,US20140027136A1,US20140027136A1#2,placed adjacent to a weed,0.681128,partial,1
+C03,1,U112,US20260007131A1,US20260007131A1#1,control undesired plants or inhibit their growth,0.863963,substitute,1
+C03,2,U060,US20170215404A1,US20170215404A1#1,selective removal of undesirable plants,0.851893,partial,1
+C03,3,U083,US20220400605A1,US20220400605A1#1,remove weeds and other unwanted plants,0.846971,partial,1
+C03,4,U001,US10058087B2,US10058087B2#1,damage undesirable plants,0.840109,substitute,1
+C03,5,U109,US20250204512A1,US20250204512A1#2,kill unwanted plants,0.827792,substitute,1
+C03,6,U094,US20240074429A1,US20240074429A1#2,kill a plant or attenuate plant growth,0.810842,substitute,1
+C03,7,U097,US20240389590A1,US20240389590A1#1,"control weeds, pests and diseases in plants",0.802137,substitute,1
+C03,8,U062,US20170215404A1,US20170215404A1#3,engage plants such as weeds,0.796435,partial,1
+C03,9,U077,US20210227825A1,US20210227825A1#2,control weeds growing in the vicinity of a beneficial plant,0.753829,substitute,1
+C03,10,U102,US20250008942A1,US20250008942A1#3,"reducing a population of invasive alien plants, pests, weeds and/or grass",0.734355,substitute,1
+C04,1,U066,US20170295712A1,US20170295712A1#1,pull weed out of the ground,0.923873,partial,1
+C04,2,U119,US7281740B1,US7281740B1#1,pull weed out of the ground,0.923873,partial,1
+C04,3,U088,US20230147964A1,US20230147964A1#2,pull a root of the weed out of the ground,0.874451,partial,1
+C04,4,U135,US9736972B1,US9736972B1#6,extract weed by pulling upward,0.855285,direct,1
+C04,5,U133,US9596840B1,US9596840B1#1,grasp weed members to pull upwardly out of the supporting soil,0.825882,substitute,1
+C04,6,U117,US20260114350A1,US20260114350A1#3,pull weed from the soil and through the vacuum port,0.798428,substitute,1
+C04,7,U098,US20240407276A1,US20240407276A1#1,capture weed root material,0.796035,partial,1
+C04,8,U027,US20080105444A1,US20080105444A1#1,automatic side ejection of turf or weed root plug,0.681512,partial,1
+C05,1,U046,US20130270496A1,US20130270496A1#2,cut through weeds and thick vegetation,0.849135,partial,1
+C05,2,U030,US20080264655A1,US20080264655A1#2,slice the ground to sever weeds and foliage,0.84518,partial,1
+C05,3,U110,US20250366461A1,US20250366461A1#1,cause damage to weeds passing between and/or under,0.825865,substitute,1
+C05,4,U002,US10058087B2,US10058087B2#3,engage weeds and draw into the grooves,0.80675,substitute,1
+C05,5,U085,US20230021925A1,US20230021925A1#1,pull out weeds between rows,0.801229,partial,1
+C05,6,U015,US11606905B2,US11606905B2#1,cut and grind weed growth above the canopy,0.798289,partial,1
+C05,7,U035,US20110278030A1,US20110278030A1#1,remove weeds from rows of fruit or nut bearing plants,0.78697,partial,1
+C06,1,U127,US9049812B1,US9049812B1#1,remove vegetation from soil,0.857044,partial,1
+C06,2,U026,US20060289178A1,US20060289178A1#1,remove plants from soil,0.846963,partial,1
+C06,3,U078,US20210235607A1,US20210235607A1#4,rotate and dig up the soil to remove weeds from plants,0.825114,direct,1
+C06,4,U095,US20240180142A1,US20240180142A1#5,move through the soil to remove at least a portion of the identified plant organism,0.806484,partial,1
+C06,5,U107,US20250072307A1,US20250072307A1#3,rotate plant for removal from the ground,0.795335,substitute,1
+C06,6,U128,US9049812B1,US9049812B1#2,remove vegetation from soil by entangling the vegetation within the separated coils,0.782196,partial,1
+C06,7,U132,US9596796B2,US9596796B2#1,move base relative to a ground surface for removing vegetation,0.75606,partial,1
+C07,1,U039,US20120261148A1,US20120261148A1#1,remove the weeds,0.949124,partial,1
+C07,2,U042,US20130075118A1,US20130075118A1#3,remove the weeds,0.949124,partial,1
+C07,3,U086,US20230021925A1,US20230021925A1#2,chop the weeds,0.91198,partial,1
+C07,4,U073,US20190021206A1,US20190021206A1#1,uproot the weeds,0.889616,direct,1
+C07,5,U111,US20250366461A1,US20250366461A1#3,compress the weeds,0.84337,substitute,1
+C07,6,U063,US20170238460A1,US20170238460A1#3,cut the weed,0.808038,partial,1
+C07,7,U131,US9554496B1,US9554496B1#1,engage with a weed,0.756622,partial,1
+C08,1,U052,US20150034889A1,US20150034889A1#2,remove plants including the root from the ground,0.896132,substitute,1
+C08,2,U056,US20150313075A1,US20150313075A1#1,remove plants including the root from the earth,0.875633,partial,1
+C08,3,U036,US20110278030A1,US20110278030A1#3,sever upper foliage from its roots,0.834905,partial,1
+C08,4,U031,US20090101374A1,US20090101374A1#1,sever roots and retain the weeds in earth,0.831785,partial,1
+C08,5,U032,US20090283281A1,US20090283281A1#1,"uproot, extract and remove the unwanted vegetation",0.797124,partial,1
+C08,6,U118,US7083001B1,US7083001B1#1,extracting fibrous root systems,0.737597,partial,1
+C09,1,U018,US12232489B2,US12232489B2#1,deliver an electrostatic shock to a single contact point on a weed plant,0.840305,substitute,1
+C09,2,U025,US20060265946A1,US20060265946A1#1,transfer electric energy to the plant to be eradicated,0.836561,substitute,1
+C09,3,U076,US20210153496A1,US20210153496A1#4,apply RF energy to the soil probe to kill the plant,0.816225,substitute,1
+C09,4,U057,US20150327535A1,US20150327535A1#4,strike a selected plant,0.79475,partial,1
+C10,1,U037,US20120103640A1,US20120103640A1#1,sever the weed's foliage from the stem,0.894466,substitute,1
+C10,2,U016,US12185712B2,US12185712B2#4,kill or damage the weed,0.88944,substitute,1
+C10,3,U038,US20120103640A1,US20120103640A1#2,crush the weed stalk and attendant root structure,0.866193,substitute,1
+C10,4,U022,US12471588B1,US12471588B1#4,eliminate the respective weed plant,0.848141,substitute,1
+C11,1,U134,US9736972B1,US9736972B1#4,cut through the roots,0.864618,direct,1
+C11,2,U108,US20250176449A1,US20250176449A1#3,cut a root of a weed,0.861466,partial,1
+C11,3,U103,US20250040534A1,US20250040534A1#1,do the cutting,0.819746,partial,1
+C11,4,U061,US20170215404A1,US20170215404A1#2,cutting plant material,0.812795,partial,1
+C12,1,U084,US20220400605A1,US20220400605A1#2,sever plant growth on the surface and beneath the soil surface,0.838242,partial,1
+C12,2,U089,US20230172100A1,US20230172100A1#1,sever plants,0.825175,partial,1
+C12,3,U005,US10327371B2,US10327371B2#4,sheer weeds or other vegetation,0.821544,partial,1
+C13,1,U043,US20130081832A1,US20130081832A1#2,wedge undesirable growth within the narrow region for enabling the removal,0.862068,partial,1
+C13,2,U044,US20130081832A1,US20130081832A1#3,removal of undesirable growth,0.855421,partial,1
+C13,3,U003,US10070571B1,US10070571B1#1,clean out and remove undesirable growth and debris from crevices,0.784104,partial,1
+C14,1,U011,US11134608B2,US11134608B2#4,apply herbicides on a field,0.898188,partial,1
+C14,2,U129,US9149825B1,US9149825B1#2,leach herbicide onto ground,0.869023,substitute,1
+C14,3,U080,US20220061326A1,US20220061326A1#1,apply glufosinate or a salt thereof and at least one different herbicide,0.861689,substitute,1
+C15,1,U091,US20230200273A1,US20230200273A1#4,remove loosened plant from the soil,0.882765,substitute,1
+C15,2,U079,US20220030754A1,US20220030754A1#4,pull the plant out of the soil surrounding the plant,0.881732,substitute,1
+C15,3,U124,US8613326B2,US8613326B2#4,eject unearthed entrapped weed from helix,0.791153,substitute,1
+C16,1,U069,US20180139948A1,US20180139948A1#4,leave remediation agent in the concave cavity to remediate aquatic vegetation,0.88967,substitute,1
+C16,2,U068,US20180139948A1,US20180139948A1#1,position housing with the concave cavity facing downward over the aquatic vegetation,0.88967,substitute,1
+C17,1,U087,US20230147964A1,US20230147964A1#1,engage a claw to a stem,0.890686,partial,1
+C17,2,U051,US20150034889A1,US20150034889A1#1,firmly grip a weed stem,0.890686,substitute,1
+C18,1,U007,US10602663B2,US10602663B2#1,cut aquatic vegetation in the body of water,0.868503,partial,1
+C18,2,U008,US10602663B2,US10602663B2#2,transmit the cut vegetation up and onto the vehicle,0.868503,partial,1
+C19,1,U012,US11134608B2,US11134608B2#5,hoeing the ground,0.851533,partial,1
+C19,2,U049,US20140027136A1,US20140027136A1#4,raise the clod of earth,0.851533,partial,1
+C20,1,U021,US12256725B2,US12256725B2#4,steer focused microwave beam direction to align target area with target weed plant,0.914892,substitute,1
+C20,2,U082,US20220361475A1,US20220361475A1#3,direct one or more directed energy beams onto the target vegetation,0.914892,substitute,1
+C21,1,U034,US20110232180A1,US20110232180A1#2,diminish broadleaf weed through exposure to the calcium magnesium acetate,0.95995,substitute,1
+C21,2,U033,US20110232180A1,US20110232180A1#1,apply granular calcium magnesium acetate to a leaf on a broadleaf weed,0.95995,substitute,1
+C22,1,U120,US7281740B1,US7281740B1#3,close around the root,0.857462,partial,1
+C22,2,U041,US20130075118A1,US20130075118A1#1,sever roots,0.857462,partial,1
+C23,1,U064,US20170290324A1,US20170290324A1#2,heat and dry out the roots,0.886128,substitute,1
+C23,2,U105,US20250057145A1,US20250057145A1#2,hold the liquid directly against the plant,0.886127,substitute,1
+C24,1,U023,US12714105B2,US12714105B2#1,contacting an undesired plant,0.920092,substitute,1
+C24,2,U090,US20230189681A1,US20230189681A1#6,disturb the plant,0.920092,partial,1
+C25,1,U100,US20250008942A1,US20250008942A1#1,provide a device adapted for generating microwave radiation,0.894712,substitute,1
+C25,2,U020,US12256725B2,US12256725B2#1,generate microwaves for controlling the weed growth,0.894712,substitute,1
+C26,1,U059,US20170208730A1,US20170208730A1#1,crush and terminate cover crops or plants materials,0.88904,substitute,1
+C26,2,U121,US7604067B1,US7604067B1#2,flatten targeted crops,0.88904,substitute,1
+C27,1,U014,US11596140B2,US11596140B2#1,direct multiple vines into the vine collection area,1.0,substitute,1
+C28,1,U006,US10561136B2,US10561136B2#1,cut Phragmite or open stalk reeds at a location of between,1.0,partial,1
+C29,1,U009,US10772316B2,US10772316B2#2,apply mechanical damage,1.0,substitute,1
+C30,1,U017,US12225895B2,US12225895B2#7,inject water with a temperature of at least 60° C,1.0,substitute,1
+C31,1,U048,US20140027136A1,US20140027136A1#3,cut a cylindrical shaped hole,1.0,partial,1
+C32,1,U019,US12232489B2,US12232489B2#2,cause weed plant to lose turgor pressure by causing cells with water to burst,1.0,substitute,1
+C33,1,U024,US20050262761A1,US20050262761A1#2,scorching,1.0,substitute,1
+C34,1,U053,US20150075066A1,US20150075066A1#5,emit a laser beam to damage a target,1.0,substitute,1
+C35,1,U067,US20170311531A1,US20170311531A1#3,force point upwards and lift the implanted object,1.0,substitute,1
+C36,1,U081,US20220202004A1,US20220202004A1#2,apply a voltage between the at least one contact electrode,1.0,substitute,1
+C37,1,U096,US20240324582A1,US20240324582A1#1,pull or move vines toward the winch and remove vines from the tree,1.0,substitute,1
+C38,1,U101,US20250008942A1,US20250008942A1#2,"irradiating frozen soil comprising invasive alien plants, pests, weeds and/or grass",1.0,substitute,1
+C39,1,U104,US20250057145A1,US20250057145A1#1,wrap outer metal component about one or more sections,1.0,substitute,1
+C40,1,U106,US20250072307A1,US20250072307A1#1,positioning the plant between the first gripping plate and the second gripping plate,1.0,substitute,1
+C41,1,U113,US20260007131A1,US20260007131A1#2,apply an effective amount of a difluorobutenoic acid amide compound,1.0,substitute,1
+C42,1,U114,US20260020555A1,US20260020555A1#1,rotate to clear brush,1.0,partial,1
+C43,1,U122,US8555993B2,US8555993B2#3,"combines functionality of gardening hoe, sod cutter and pick ax",1.0,partial,1
+C44,1,U126,US8813862B2,US8813862B2#3,remove out,1.0,partial,1
+C45,1,U130,US9149825B1,US9149825B1#3,prevent unwanted grass from growing adjacent to the sprinkler head,1.0,substitute,1

@@ -9,6 +9,9 @@
 
 500건씩 끝까지 (끊기면 같은 명령을 다시 실행):
   conda run -n scenario-space python -u 04_src/weeding_card/run_expand_batches.py
+
+미국 특허만:
+  conda run -n scenario-space python -u 04_src/weeding_card/run_expand_batches.py --jurisdiction US
 """
 
 from __future__ import annotations
@@ -256,9 +259,13 @@ def pid_alive(pid: int) -> bool:
     return True
 
 
-def take_batch(queue: pd.DataFrame, done: set[str], size: int) -> pd.DataFrame:
-    pending = queue.loc[~queue["google_id"].isin(done), "google_id"]
-    chosen = pending.head(size)
+def take_batch(
+    queue: pd.DataFrame, done: set[str], size: int, jurisdiction: str | None = None
+) -> pd.DataFrame:
+    pending = queue.loc[~queue["google_id"].isin(done)]
+    if jurisdiction:
+        pending = pending.loc[pending["Jurisdiction"] == jurisdiction]
+    chosen = pending["google_id"].head(size)
     return queue[queue["google_id"].isin(set(chosen))].sort_values("queue_ord")
 
 
@@ -357,7 +364,7 @@ def run_one(batch: pd.DataFrame, batch_csv: Path) -> int:
     return proc.returncode
 
 
-def run_forever(batch_size: int) -> int:
+def run_forever(batch_size: int, jurisdiction: str | None = None) -> int:
     acquire_lock()
     if not wait_ollama(tries=3, pause_s=10):
         stamp("EXPAND stop ollama_down")
@@ -373,14 +380,22 @@ def run_forever(batch_size: int) -> int:
     if backfilled:
         stamp(f"지도에 빠져 있던 방법 C {backfilled}건을 보강")
     n_queue = len(queue)
+    if jurisdiction:
+        n_scope = int((queue["Jurisdiction"] == jurisdiction).sum())
+        stamp(f"EXPAND jurisdiction={jurisdiction} queue_in_scope={n_scope}")
+    else:
+        n_scope = n_queue
     while True:
-        batch = take_batch(queue, done, batch_size)
+        batch = take_batch(queue, done, batch_size, jurisdiction)
         if batch.empty:
-            stamp(f"EXPAND done queue={n_queue}")
+            stamp(f"EXPAND done queue={n_queue} jurisdiction={jurisdiction or 'ALL'}")
             write_summary(n_queue, 0, attempts)
             return 0
         gids = [str(g) for g in batch["google_id"]]
-        pending_before = int((~queue["google_id"].isin(done)).sum())
+        pending_mask = ~queue["google_id"].isin(done)
+        if jurisdiction:
+            pending_mask = pending_mask & (queue["Jurisdiction"] == jurisdiction)
+        pending_before = int(pending_mask.sum())
         stamp(
             f"EXPAND batch start n={len(gids)} pending={pending_before} "
             f"first={gids[0]} last={gids[-1]}"
@@ -413,7 +428,10 @@ def run_forever(batch_size: int) -> int:
         save_attempts(attempts)
         append_held(held_rows)
         added = append_map(gids, queue)
-        pending_after = int((~queue["google_id"].isin(done)).sum())
+        pending_mask = ~queue["google_id"].isin(done)
+        if jurisdiction:
+            pending_mask = pending_mask & (queue["Jurisdiction"] == jurisdiction)
+        pending_after = int(pending_mask.sum())
         write_summary(n_queue, pending_after, attempts)
         stamp(
             f"EXPAND batch done c_new={added} settled={len(newly)} "
@@ -429,13 +447,19 @@ def main() -> None:
     parser.add_argument("--build", action="store_true", help="대기열만 만들고 끝낸다")
     parser.add_argument("--rebuild", action="store_true", help="대기열을 다시 만든다")
     parser.add_argument("--batch-size", type=int, default=BATCH_SIZE)
+    parser.add_argument(
+        "--jurisdiction",
+        default=None,
+        help="이 관할만 추론한다. 예: US. 없으면 대기열 순서대로 전부.",
+    )
     args = parser.parse_args()
     if args.build or args.rebuild:
         build_queue(rebuild=args.rebuild)
         return
     if not QUEUE.exists():
         build_queue(rebuild=False)
-    raise SystemExit(run_forever(args.batch_size))
+    jurisdiction = args.jurisdiction.upper() if args.jurisdiction else None
+    raise SystemExit(run_forever(args.batch_size, jurisdiction))
 
 
 if __name__ == "__main__":

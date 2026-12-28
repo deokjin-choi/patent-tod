@@ -1,0 +1,5 @@
+cluster_id,mixed,confidence,note,gemma_principle_id,principle_id,scope,evidence_span,rationale
+C09,True,medium,"구성원 구절 3개는 전기·RF이고, 'strike a selected plant'는 회전 절단이다. 다수 원리는 P3로 두고 혼재로 표시한다.",P3,,,,
+C31,False,medium,action_phrase가 'in the earth'를 떨어뜨려 Gemma가 P2로 읽었다. 같은 특허의 흙덩이 들어올림과 맞춰 P1로 고친다.,P2,P1,in_scope,cut a cylindrical shaped hole,"The cylindrical hole is an auger cut in the earth around a weed, so the cluster is soil work."
+C32,False,medium,구절만 보면 세포 파열이라 P2로 읽혔다. 같은 특허 C09의 전기 충격 효과이므로 P3로 고친다.,P2,P3,in_scope,cause weed plant to lose turgor pressure by causing cells with water to burst,"The turgor-pressure burst is the stated effect of electrostatic weeding, not mechanical shoot crush."
+C39,False,medium,현장 밖 장소가 아니라 부품 조립 구절이다. P6가 아니라 P5로 둔다. 같은 특허 C23의 액체 접촉과 함께 읽어야 약제 랩이 보인다.,P6,P5,unclear,wrap outer metal component about one or more sections,The phrase only states wrapping a metal component and does not name a field place or a weeding mechanism.

@@ -1,0 +1,7 @@
+principle_id,principle_ko,n_patents,battery_electric,not_specified,human_power,other,grid_electric,combustion_engine,tractor_pto_or_hydraulics
+P1,토양 작업·뿌리 절단·인발,52,6.0,16,31.0,1.0,1.0,1.0,1.0
+P2,지상부 절단·파쇄·압착,14,1.0,7,3.0,0.0,0.0,1.0,2.0
+P3,비기계 에너지·열,13,3.0,8,1.0,0.0,2.0,2.0,1.0
+P4,화학·약제,5,0.0,5,0.0,0.0,0.0,0.0,0.0
+P5,동작 불충분 구절,25,3.0,14,7.0,1.0,0.0,0.0,1.0
+P6,W1 현장 밖 대상·환경,6,0.0,4,2.0,0.0,0.0,0.0,0.0

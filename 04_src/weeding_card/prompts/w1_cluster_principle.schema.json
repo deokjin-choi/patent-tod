@@ -1,0 +1,41 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "principle_id",
+    "principle_name",
+    "scope",
+    "mixed",
+    "confidence",
+    "evidence_span",
+    "rationale"
+  ],
+  "properties": {
+    "principle_id": {
+      "type": "string",
+      "enum": ["P1", "P2", "P3", "P4", "P5", "P6"]
+    },
+    "principle_name": {
+      "type": "string",
+      "enum": [
+        "soil_root_extract",
+        "shoot_cut_crush",
+        "energy_heat",
+        "chemical",
+        "underspecified",
+        "out_of_scope"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "enum": ["in_scope", "out_of_scope", "unclear"]
+    },
+    "mixed": {"type": "boolean"},
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"]
+    },
+    "evidence_span": {"type": "string"},
+    "rationale": {"type": "string"}
+  }
+}
