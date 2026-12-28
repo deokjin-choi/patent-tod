@@ -586,6 +586,12 @@ def run_report() -> None:
             lines.append(f"--- {rec['cluster_id']} {rec['mechanism_name_ko']}")
     lines.append("```")
     lines.append("")
+    lines.append("비중은 두 기준으로 같이 본다. 기능은 군집 하나에만 들어가므로 기능 비중 합은 100%다. 특허는 여러 기능이 서로 다른 군집·원리에 들어갈 수 있어 특허 비중은 중복을 허용한다.")
+    lines.append("")
+    lines.append("![상위 원리와 1차 군집의 전체 비중](w1-landscape-tod-figures/principle_cluster_share_heatmap.png)")
+    lines.append("")
+    lines.append("진한 행은 상위 원리다. 그 아래 행은 그 원리에 들어간 1차 군집이다. 칸의 숫자는 건수와 전체 대비 비중이다. 기능 분모는 137, 특허 분모는 98이다. 같은 수치는 [09_share_heatmap.csv](w1-us-tables/09_share_heatmap.csv)에 있다.")
+    lines.append("")
     lines.append("## 2. 특허 기준 현황")
     lines.append("")
     lines.append(
